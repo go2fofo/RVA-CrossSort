@@ -1,0 +1,107 @@
+{
+  "headers": [
+    [
+      { "title": "日期", "colspan": 1, "rowspan": 1 },
+      { "title": "地区", "colspan": 1, "rowspan": 1 },
+      { "title": "纬度", "colspan": 1, "rowspan": 1 },
+      { "title": "平台", "colspan": 1, "rowspan": 1 },
+      { "title": "平台DAU", "colspan": 1, "rowspan": 1 }
+    ]
+  ],
+  "rows": [
+    {
+      "id": "row-1",
+      "cells": [
+        { "value": "20250101", "colSpan": 1, "rowSpan": 6 },
+        { "value": "北京", "colSpan": 1, "rowSpan": 3 },
+        { "value": 39.9, "colSpan": 1, "rowSpan": 3 },
+        { "value": "微信小程序", "colSpan": 1, "rowSpan": 1 },
+        { "value": 5399070, "colSpan": 1, "rowSpan": 1 }
+      ]
+    },
+    {
+      "id": "row-1-2",
+      "cells": [
+        { "value": "点评APP", "colSpan": 1, "rowSpan": 1 },
+        { "value": 2537534, "colSpan": 1, "rowSpan": 1 }
+      ]
+    },
+    {
+      "id": "row-1-3",
+      "cells": [
+        { "value": "美团APP", "colSpan": 1, "rowSpan": 1 },
+        { "value": 39420903, "colSpan": 1, "rowSpan": 1 }
+      ]
+    },
+    {
+      "id": "row-1-4",
+      "cells": [
+        { "value": "上海", "colSpan": 1, "rowSpan": 3 },
+        { "value": 31.23, "colSpan": 1, "rowSpan": 3 },
+        { "value": "微信小程序", "colSpan": 1, "rowSpan": 1 },
+        { "value": 8090708, "colSpan": 1, "rowSpan": 1 }
+      ]
+    },
+    {
+      "id": "row-1-5",
+      "cells": [
+        { "value": "点评APP", "colSpan": 1, "rowSpan": 1 },
+        { "value": 1737534, "colSpan": 1, "rowSpan": 1 }
+      ]
+    },
+    {
+      "id": "row-1-6",
+      "cells": [
+        { "value": "美团APP", "colSpan": 1, "rowSpan": 1 },
+        { "value": 28420903, "colSpan": 1, "rowSpan": 1 }
+      ]
+    },
+    {
+      "id": "row-2",
+      "cells": [
+        { "value": "20250102", "colSpan": 1, "rowSpan": 6 },
+        { "value": "北京", "colSpan": 1, "rowSpan": 3 },
+        { "value": 39.9, "colSpan": 1, "rowSpan": 3 },
+        { "value": "微信小程序", "colSpan": 1, "rowSpan": 1 },
+        { "value": 539070807, "colSpan": 1, "rowSpan": 1 }
+      ]
+    },
+    {
+      "id": "row-2-2",
+      "cells": [
+        { "value": "点评APP", "colSpan": 1, "rowSpan": 1 },
+        { "value": 2537433, "colSpan": 1, "rowSpan": 1 }
+      ]
+    },
+    {
+      "id": "row-2-3",
+      "cells": [
+        { "value": "美团APP", "colSpan": 1, "rowSpan": 1 },
+        { "value": 139420903, "colSpan": 1, "rowSpan": 1 }
+      ]
+    },
+    {
+      "id": "row-2-4",
+      "cells": [
+        { "value": "上海", "colSpan": 1, "rowSpan": 3 },
+        { "value": 31.23, "colSpan": 1, "rowSpan": 3 },
+        { "value": "微信小程序", "colSpan": 1, "rowSpan": 1 },
+        { "value": 739070807, "colSpan": 1, "rowSpan": 1 }
+      ]
+    },
+    {
+      "id": "row-2-5",
+      "cells": [
+        { "value": "点评APP", "colSpan": 1, "rowSpan": 1 },
+        { "value": 4537433, "colSpan": 1, "rowSpan": 1 }
+      ]
+    },
+    {
+      "id": "row-2-6",
+      "cells": [
+        { "value": "美团APP", "colSpan": 1, "rowSpan": 1 },
+        { "value": 239420903, "colSpan": 1, "rowSpan": 1 }
+      ]
+    }
+  ]
+}
