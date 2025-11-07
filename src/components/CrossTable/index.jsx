@@ -1,6 +1,6 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import tableData from './tableData.json';
-import './cross-table-test.less';
+import './index.less';
 import { Pagination } from 'antd';
 import { CaretUpOutlined, CaretDownOutlined } from '@ant-design/icons';
 
